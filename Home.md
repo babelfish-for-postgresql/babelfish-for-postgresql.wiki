@@ -1,1 +1,1 @@
-Welcome to the babelfish-for-postgresql wiki!
+Welcome to the babelfish-for-postgresql wiki (modified)!
