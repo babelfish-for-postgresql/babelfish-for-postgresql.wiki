@@ -8,6 +8,7 @@ Babelfish for PostgreSQL is an open source project available under the Apache 2.
 * Support for collations supported by SQL Server by mapping them to comparable collations provided by Babelfish.
 * Support for encryption using configurable SSL/TLS support.
 * Support for username/password based authentication as well as using Kerberos.
+* Support for the SQL Server security model - permissions and ownership of securables.
 * Query Plan improvement features such as support for explain plan and query hints.
 * Limited support for Linked Servers.
 
