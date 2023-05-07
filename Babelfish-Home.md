@@ -11,6 +11,8 @@ Babelfish for PostgreSQL is an open source project available under the Apache 2.
 * Query Plan improvement features such as support for explain plan and query hints.
 * Limited support for Linked Servers.
 
+In addition, a standalone compatibility assessment tool called Babelfish Compass is provided, which can be used by users to quickly analyze T-SQL DDL/SQL scripts for compatibility with Babelfish. An executable version of the tool can be dowloaded from [here](https://github.com/babelfish-for-postgresql/babelfish_compass/releases/latest).
+
 ## Getting Started
 
 Get instructions for downloading and setting up Babelfish at the following page [Building from Source]( https://babelfishpg.org/docs/installation/compiling-babelfish-from-source/).
