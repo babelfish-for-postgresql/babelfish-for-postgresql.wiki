@@ -27,7 +27,9 @@ Babelfish for PostgreSQL releases are done in github. Please see the [Babelfish 
 You are welcome to send pull requests to contribute to the Babelfish code base! Check [Contributing to Babelfish](https://babelfishpg.org/docs/contributing/) for guidelines.
 
 ## Contact
-We use Github issues only for bug reports.
+We use Github issues for bug reports and other help. Please visit one of the below repositories and open an issue report.
 
 * [Babelfish Github Issues](https://github.com/babelfish-for-postgresql/babelfish_extensions/issues)
 * [Babelfish Compass Github Issues](https://github.com/babelfish-for-postgresql/babelfish_compass/issues)
+
+Please make sure that the steps to reproduce the issue, your software versions, and all other relevant information about your installation is included in the report to make it easier to reproduce the issue and track down the cause. If the issue is causing a crash, a [gdb backtrace](https://ftp.gnu.org/old-gnu/Manuals/gdb/html_node/gdb_42.html) is highly appreciated.
