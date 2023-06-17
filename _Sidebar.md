@@ -1,3 +1,4 @@
+## Contents
 * [Babelfish Wiki](https://github.com/babelfish-for-postgresql/babelfish-for-postgresql/wiki)
 * Overview
 * [Major Version Upgrade](https://github.com/babelfish-for-postgresql/babelfish-for-postgresql/wiki/Babelfish-Major-Version-Upgrade)
