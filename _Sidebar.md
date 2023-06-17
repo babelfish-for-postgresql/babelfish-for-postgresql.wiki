@@ -4,5 +4,6 @@
 * [Major Version Upgrade](https://github.com/babelfish-for-postgresql/babelfish-for-postgresql/wiki/Babelfish-Major-Version-Upgrade)
 * Features
   * [Using Explain Plan](https://github.com/babelfish-for-postgresql/babelfish-for-postgresql/wiki/Reviewing-Babelfish-query-performance)
+  * [Using T‐SQL Query hints](https://github.com/babelfish-for-postgresql/babelfish-for-postgresql/wiki/Using-T%E2%80%90SQL-query-hints-to-improve-Babelfish-query-performance)
   * [Kerberos support](https://github.com/babelfish-for-postgresql/babelfish-for-postgresql/wiki/Babelfish-for-PostgreSQL-with-Kerberos-authentication)
   * [Support for Linked Servers](https://github.com/babelfish-for-postgresql/babelfish-for-postgresql/wiki/Babelfish-Linked-Servers)
