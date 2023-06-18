@@ -8,3 +8,4 @@
   * [Using T‐SQL Query hints](https://github.com/babelfish-for-postgresql/babelfish-for-postgresql/wiki/Using-T%E2%80%90SQL-query-hints-to-improve-Babelfish-query-performance)
   * [Kerberos support](https://github.com/babelfish-for-postgresql/babelfish-for-postgresql/wiki/Babelfish-for-PostgreSQL-with-Kerberos-authentication)
   * [Support for Linked Servers](https://github.com/babelfish-for-postgresql/babelfish-for-postgresql/wiki/Babelfish-Linked-Servers)
+  * [Setting Babelfish product version](https://github.com/babelfish-for-postgresql/babelfish-for-postgresql/wiki/Using-Babelfish-product-version-GUC)
