@@ -1,4 +1,6 @@
+# Table of Contents
 - [Ways to Contribute](#ways-to-contribute)
+- [Before Code Contribution](#before-code-contribution)
 
 # Ways to Contribute
 Other than contributing code changes, there're lots of other ways to contribute to the Babelfish for PostgreSQL community. For example:
@@ -14,3 +16,22 @@ Other than contributing code changes, there're lots of other ways to contribute 
 We respect intellectual property rights of others and we want to make sure all incoming contributions are correctly attributed and licensed. A Developer Certificate of Origin (DCO) is a lightweight mechanism to do that.
 
 Before contributing to the Babelfish projects, please make sure that you are able to sign the DCO. Your change will not be merged unless you have proper DCO signed. See the details of the [Developer Certificate of Origin](https://github.com/babelfish-for-postgresql/babelfish_extensions/blob/BABEL_3_X_DEV/CONTRIBUTING.md#developer-certificate-of-origin).
+
+# Basic Development Workflow
+
+## Building Babelfish
+Since Babelfish is a set of extensions and dependencies that are integrated with the PostgreSQL eco-system, the build mechanisms follow how PostgreSQL is built and installed.
+
+For more details, refer to [Building Babelfish](contrib/README.md).
+
+## How to Run Unit Tests
+
+We use a home-grown test framework based on JDBC to execute a large number of unit tests which uses the JDBC Driver for SQL Server for database connectivity and allows you to perform end-to-end testing (i.e. testing of the T-SQL syntax and TDS protocol implementation) of Babelfish without the need to write any application level testing code.
+
+Please refer to the [README.md](test/JDBC/README.md) for details on how to use the JDBC test framework.
+
+## Other Testing frameworks
+We also have other testing frameworks that are used to test Babelfish functionality from different client drivers.
+* [DotNet](test/dotnet)
+* [ODBC](test/odbc)
+* [Python](test/python) 
