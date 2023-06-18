@@ -90,7 +90,7 @@ execute sp_babelfish_configure '%explain%';
 | ---------------------------------- | ------- | ----------------------------------- |
 | babelfishpg_tsql.explain_buffers | off | Include information on buffer usage bool |
 | babelfishpg_tsql.explain_costs | on | Include information on estimated startup and total cost |
-| babelfishpg_tsql.explain_format text | Specify the output format, which can be TEXT, XML, JSON, or YAML |
+| babelfishpg_tsql.explain_format | text | Specify the output format for `EXPLAIN` plan, which can be TEXT, XML, JSON, or YAML |
 | babelfishpg_tsql.explain_settings | off | Include information on configuration parameters |
 | babelfishpg_tsql.explain_summary | off | Include summary information (e.g., totaled timing information) after the query plan |
 | babelfishpg_tsql.explain_timing | off | Include actual startup time and time spent in each node in the output |
