@@ -1,6 +1,7 @@
 ## Contents
 * [Babelfish Wiki](https://github.com/babelfish-for-postgresql/babelfish-for-postgresql/wiki)
 * Overview
+* [Contributors' Guide](https://github.com/babelfish-for-postgresql/babelfish-for-postgresql/wiki/Babelfish-Contribution-Guide)
 * [Major Version Upgrade](https://github.com/babelfish-for-postgresql/babelfish-for-postgresql/wiki/Babelfish-Major-Version-Upgrade)
 * Features
   * [Using Explain Plan](https://github.com/babelfish-for-postgresql/babelfish-for-postgresql/wiki/Reviewing-Babelfish-query-performance)
