@@ -34,4 +34,6 @@ Please refer to the [README.md](test/JDBC/README.md) for details on how to use t
 We also have other testing frameworks that are used to test Babelfish functionality from different client drivers.
 * [DotNet](test/dotnet)
 * [ODBC](test/odbc)
-* [Python](test/python) 
+* [Python](test/python)
+
+## Continuous Integration
