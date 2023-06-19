@@ -1,6 +1,12 @@
 # Table of Contents
 - [Ways to Contribute](#ways-to-contribute)
 - [Before Code Contribution](#before-code-contribution)
+- [Basic Development Workflow](#basic-development-workflow)
+  - [Building and Testing Babelfish](#building-testing-babelfish)
+  - [How to Run Unit Tests](#run-unit-tests)
+  - [Other Testing frameworks](#other-testing-frameworks)
+  - [Continuous Integration](#continuous-integration)
+- [Code of Conduct](#code-of-conduct)
 
 # Ways to Contribute
 Other than contributing code changes, there're lots of other ways to contribute to the Babelfish for PostgreSQL community. For example:
@@ -19,7 +25,7 @@ Before contributing to the Babelfish projects, please make sure that you are abl
 
 # Basic Development Workflow
 
-## Building Babelfish
+## Building and Testing Babelfish
 Since Babelfish is a set of extensions and dependencies that are integrated with the PostgreSQL eco-system, the build mechanisms follow how PostgreSQL is built and installed.
 
 For more details, refer to [Building Babelfish](contrib/README.md).
@@ -37,3 +43,9 @@ We also have other testing frameworks that are used to test Babelfish functional
 * [Python](test/python)
 
 ## Continuous Integration
+
+# Code of Conduct
+
+This project has adopted the [Amazon Open Source Code of Conduct](https://aws.github.io/code-of-conduct). 
+
+For more information see the [Code of Conduct FAQ](https://aws.github.io/code-of-conduct-faq) or contact `opensource-codeofconduct@amazon.com` with any additional questions or comments.
