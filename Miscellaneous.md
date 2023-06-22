@@ -1,11 +1,12 @@
 # sp_babelfish_volatility
 
 **Syntax:**
-`sp_babelfish_volatility ‘function_name’, ‘volatility’`
+`sp_babelfish_volatility function_name, volatility`
 
 **Arguments:**
-`function_name` (optional) : This can be provided in the format of two-part name i.e. `‘schema_name.function_name’` or only `‘function_name’`.
-In case of when only `‘function_name’` is specified, the schema name would be taken as the default schema for the current user.
+`function_name` (optional) : This can be provided in the format of two-part name i.e. `schema_name.function_name` or only `function_name`.
+In case of when only `function_name` is specified, the schema name would be taken as the default schema for the current user.
+
 `volatility` (optional) : This value can be valid Postgres volatility i.e. `stable`, `volatile `or `immutable`.
 
 **Behaviour:**
