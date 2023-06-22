@@ -10,9 +10,9 @@ In case of when only `‘function_name’` is specified, the schema name would b
 
 **Behaviour:**
 
-* *_When no argument is passed:_ ** *It will display a list of functions (schema name, function name, volatility of the functions) present in current database. 
-* _*When only function_name is specified:*_ It will display the schema name, function name and volatility of the function that is specified.
-* *_When both arguments are passed:_* It will set the volatility of the specified function to the specified volatility.
+* **When no argument is passed**: It will display a list of functions (schema name, function name, volatility of the functions) present in current database. 
+* **When only function_name is specified**: It will display the schema name, function name and volatility of the function that is specified.
+* **When both arguments are passed**: It will set the volatility of the specified function to the specified volatility.
 
 
 Note: When `sp_babelfish_volatility` is called with `function_name `which has multiple definition, it will throw an error.
