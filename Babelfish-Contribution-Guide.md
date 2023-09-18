@@ -3,7 +3,7 @@
 - [Before Code Contribution](#before-code-contribution)
 - [Basic Development Workflow](#basic-development-workflow)
   - [Building and Testing Babelfish](#building-testing-babelfish)
-  - [How to Run Unit Tests](#run-unit-tests)
+  - [How to Run Unit Tests](#how-to-run-unit-tests)
   - [Other Testing frameworks](#other-testing-frameworks)
   - [Continuous Integration](#continuous-integration)
 - [Code of Conduct](#code-of-conduct)
