@@ -198,8 +198,6 @@ To delete an existing mapping entry, use the system stored procedure **babelfish
 
 `EXEC babelfish_remove_domain_mapping_entry 'netbios_domain_name'`
 
-You must enter the NetBIOS domain name in lower case.
-
 The following example shows how to remove the mapping for the NetBIOS name CORP:
 
 `EXEC babelfish_remove_domain_mapping_entry 'corp'`
@@ -225,6 +223,8 @@ The following example shows creating a login for the realm user [corp\test1] wit
 `CREATE LOGIN [example\test1] FROM WINDOWS WITH DEFAULT_DATABASE=db1`
 
 This example assumes that there is a mapping between the NetBIOS domain `EXAMPLE` and the DNS domain name `EXAMPLE.COM`. If there is no mapping, then you must provide the DNS domain name [`EXAMPLE.COM\test1`]. 
+
+> Logins based on Active Directory users, are limited to names of fewer than 21 characters.
 
 #### Drop login
 
