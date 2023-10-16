@@ -8,7 +8,7 @@ To use linked servers you will need to build the babelfishpg_tsql extension with
 
 ### Supported functionality
 
-Babelfish supports adding remote SQL Server or Babelfish endpoints as a linked server. You can then use OPENQUERY() to retrieve data from these linked servers.
+Babelfish supports adding remote SQL Server or Babelfish endpoints as a linked server. You can then use OPENQUERY() to retrieve data from these linked servers. Starting from Babelfish version 3.2.0, four-part names are also supported.
 
 In order to use linked servers, support for the following stored procedures and views have been added:
 
@@ -23,6 +23,8 @@ In order to use linked servers, support for the following stored procedures and 
     * **sp_dropserver**
     * **sp_droplinkedsrvlogin**
         * Since configuring remote server access specific to local login is not supported, Babelfish does not currently support the **@locallogin** parameter.
+    * **sp_serveroption**
+        * Supports only the query timeout option from Babelfish version 3.2.0.
 * Views:
     * **sys.servers**
     * **sys.linked_logins**
@@ -35,9 +37,18 @@ The connection from the source Babelfish for PostgreSQL server to the target rem
 
 If the target linked server is a Babelfish for PostgreSQL instance, set **babelfishpg_tsql.tds_ssl_encrypt = on** and **ssl = on** for the target server. For more information about SSL/TLS configuration for Babelfish for PostgreSQL, see [Babelfish Security - SSL/TLS support for client connections](https://babelfishpg.org/docs/usage/security/#ssltls-support-for-client-connections).
 
+### Adding Babelfish as a linked server from SQL Server
+Babelfish for PostgreSQL can be added as a linked server from a SQL Server. On a SQL Server database, you can add Babelfish as a linked server using Microsoft OLE DB provider for ODBC : MSDASQL.
+
+There are two ways to configure Babelfish as a linked server from SQL Server using MSDASQL provider:
+
+* Providing ODBC connection string as the provider string.
+* Provide the System DSN of ODBC data source while adding the linked server.
+
 ### Limitations
 
-1. Adding a remote Babelfish for PostgreSQL instance as a linked server from SQL Server is currently not supported.
-2. Referencing objects using four part names is currently not supported.
-3. Babelfish only supports passthrough SELECT statements with OPENQUERY(). Passthrough INSERT/UPDATE/DELETE are currently not supported with OPENQUERY().
-4. Babelfish major version upgrade might not work if there are objects dependent on OPENQUERY(). You need to ensure that any objects referencing OPENQUERY() should be dropped prior to major version upgrade.
+1. OPENQUERY() works only for SELECT and doesn't work for DML.
+2. Four-part object names work only for reading and doesn't work for modifying the remote table. An UPDATE can reference a remote table in the FROM clause without modifying it.
+3. Executing stored procedures against Babelfish linked servers isn't supported.
+4. Babelfish major version upgrade might not work if there are objects dependent on OPENQUERY() or objects referenced through four-part names. You must ensure that any objects referencing OPENQUERY() or four-part names are dropped before a major version upgrade.
+5. The following datatypes don't work as expected against remote Babelfish server: nvarchar(max), varchar(max), varbinary(max), binary(max) and time. We recommend using the CAST function to convert these to the supported datatypes.
