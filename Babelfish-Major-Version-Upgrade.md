@@ -23,18 +23,20 @@ Also in the example commands, the default database name for the Babelfish databa
 
 ## General Requirements for Major Version Upgrade
 
-* MVU is supported for Babelfish for PostgreSQL servers based on PostgreSQL 13 having version 13.6 or later. 
-* For Babelfish servers based on PostgreSQL 13, the target PostgreSQL engine version can be 14.6 or higher versions based on PostgreSQL 14.
-* You can use the following Babelfish releases as the MVU source (the Babelfish version from which you will upgrade):
-    * Babelfish 1.2.2 or higher, built with PostgreSQL 13.6
-    * Babelfish 1.3.1 or higher, built with PostgreSQL 13.7
-    * Babelfish 1.4.0 or higher, built with PostgreSQL 13.8
-    * Babelfish 1.5.0 or higher, built with PostgreSQL 13.9
+* Following table shows various major version upgrade (MVU) targets available for all the versions:
 
-    ***Note***: Babelfish versions 1.0.x, 1.1.x do not support major version upgrade.
+|Source PostgreSQL version(Babelfish version)	|Latest MVU Target PostgreSQL version(Babelfish version)	|Other Target(s)	|
+|---	|---	|---	|
+|14.8(2.5.0)	|15.3(3.2.0)	|	|
+|14.7(2.4.0)	|15.3(3.2.0)	|15.2(3.1.0)	|
+|14.6(2.3.0)	|15.3(3.2.0)	|15.2(3.1.0)	|
+|13.9(1.5.0)	|14.8(2.5.0)	|14.7(2.4.0), 14.6(2.3.0)	|
+|13.8(1.4.0)	|14.8(2.5.0)	|14.7(2.4.0), 14.6(2.3.0)	|
+|13.7(1.3.1)	|14.8(2.5.0)	|14.7(2.4.0), 14.6(2.3.0)	|
+|13.6(1.2.2)	|14.8(2.5.0)	|14.7(2.4.0), 14.6(2.3.0)	|
 
-* Currently, the following Babelfish release can be used as an upgrade target (the Babelfish version to which you will upgrade):
-    * Babelfish 2.3.0, built with PostgreSQL 14.6
+***Note***: Babelfish versions 1.0.x, 1.1.x do not support major version upgrade.
+
 * To identify the Babelfish version of the source cluster, you can query the Babelfish server. You can use the TDS port or the PostgreSQL port.
     * **Through the TDS port**: Use `sqlcmd` to connect to Babelfish and query the database as follows:
 
