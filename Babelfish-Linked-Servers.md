@@ -24,7 +24,14 @@ In order to use linked servers, support for the following stored procedures and 
     * **sp_droplinkedsrvlogin**
         * Since configuring remote server access specific to local login is not supported, Babelfish does not currently support the **@locallogin** parameter.
     * **sp_serveroption**
-        * Supports only the query timeout option from Babelfish version 3.2.0.
+        Babelfish supports following server options:
+        * query timeout (from Babelfish version 3.2.0)
+        * connect timeout (from Babelfish version 3.3.0)
+    
+    * **sp_testlinkedserver (from Babelfish version 3.3.0)**
+    * **sp_enum_oledb_providers (from Babelfish version 3.3.0)**
+
+
 * Views:
     * **sys.servers**
     * **sys.linked_logins**
