@@ -23,26 +23,27 @@ Also in the example commands, the default database name for the Babelfish databa
 
 ## General Requirements for Major Version Upgrade
 
-* Following table shows various major version upgrade (MVU) targets available for all the versions:
+The following table shows various major version upgrade (MVU) targets available for all the versions:
 
-|Source PostgreSQL version(Babelfish version)	|Latest MVU Target PostgreSQL version(Babelfish version)	|Other Target(s)	|
+|Source PostgreSQL version(Babelfish version)	|Latest MVU Target <br>PostgreSQL version(Babelfish version)	|Other Target(s)	|
 |---	|---	|---	|
-|15.5(3.4)	|16.1(4.0)	|	|
-|15.4(3.3)	|16.1(4.0)	|	|
-|15.3(3.2)	|16.1(4.0)	|	|
-|15.2(3.1)	|16.1(4.0)	|	|
+|15.5(3.4)	|16.1(4.0.0)	|	|
+|15.4(3.3)	|16.1(4.0.0)	|	|
+|15.3(3.2)	|16.1(4.0.0)	|	|
+|15.2(3.1)	|16.1(4.0.0)	|	|
 |14.10(2.7.0)	|15.5(3.4.0)	|	|
 |14.9(2.6.0)	|15.5(3.4.0)	|15.4(3.3.0)	|
 |14.8(2.5.0)	|15.5(3.4.0)	|15.4(3.3.0), 15.3(3.2.0)	|
 |14.7(2.4.0)	|15.5(3.4.0)	|15.4(3.3.0), 15.3(3.2.0), 15.2(3.1.0)	|
 |14.6(2.3.0)	|15.5(3.4.0)	|15.4(3.3.0), 15.3(3.2.0), 15.2(3.1.0)	|
-|13.9(1.5.0)	|14.8(2.5.0)	|14.7(2.4.0), 14.6(2.3.0)	|
-|13.8(1.4.0)	|14.8(2.5.0)	|14.7(2.4.0), 14.6(2.3.0)	|
-|13.7(1.3.1)	|14.8(2.5.0)	|14.7(2.4.0), 14.6(2.3.0)	|
-|13.6(1.2.2)	|14.8(2.5.0)	|14.7(2.4.0), 14.6(2.3.0)	|
+|13.9(1.5.0)	|14.10(2.7.0)	|14.9(2.6.0), 14.8(2.5.0), 14.7(2.4.0), 14.6(2.3.0)	|
+|13.8(1.4.0)	|14.10(2.7.0)	|14.9(2.6.0), 14.8(2.5.0), 14.7(2.4.0), 14.6(2.3.0)	|
+|13.7(1.3.1)	|14.10(2.7.0)	|14.9(2.6.0), 14.8(2.5.0), 14.7(2.4.0), 14.6(2.3.0)	|
+|13.6(1.2.2)	|14.10(2.7.0)	|14.9(2.6.0), 14.8(2.5.0), 14.7(2.4.0), 14.6(2.3.0)	|
 
 
-***Note***: Babelfish versions 1.0.x, 1.1.x do not support major version upgrade.
+> [!IMPORTANT] 
+> _**Babelfish versions 1.0.x, 1.1.x do not support major version upgrade.**_
 
 * To identify the Babelfish version of the source cluster, you can query the Babelfish server. You can use the TDS port or the PostgreSQL port.
     * **Through the TDS port**: Use `sqlcmd` to connect to Babelfish and query the database as follows:
