@@ -170,7 +170,8 @@ Also in the example commands, the default database name for the Babelfish databa
 
 1. It is important to make sure that the required Babelfish parameters are the same after the major version upgrade as what we noted in step 3 earlier.
 
-   > *For example, if babelfishpg_tsql.migration_mode was multi-db before the upgrade, but after the upgrade it changes to single-db, then you will not able to see any user defined databases that were there before the upgrade.*
+> [!WARNING] 
+> *For example, if babelfishpg_tsql.migration_mode was multi-db before the upgrade, but after the upgrade it changes to single-db, then you will not able to see any user defined databases that were there before the upgrade.*
 
    The following parameters need to be validated:
     a. babelfishpg_tds.tds_default_numeric_precision
