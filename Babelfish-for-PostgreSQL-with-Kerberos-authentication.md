@@ -224,6 +224,7 @@ The following example shows creating a login for the realm user [corp\test1] wit
 
 This example assumes that there is a mapping between the NetBIOS domain `EXAMPLE` and the DNS domain name `EXAMPLE.COM`. If there is no mapping, then you must provide the DNS domain name [`EXAMPLE.COM\test1`]. 
 
+> [!TIP]
 > Logins based on Active Directory users, are limited to names of fewer than 21 characters.
 
 #### Drop login
@@ -243,6 +244,7 @@ _DISABLE_ – To disable a login. You can't use a disabled login for authenticat
 _ENABLE_ – To enable a disabled login.
 _DEFAULT_DATABASE_ – To change the default database of a login.
 
+> [!IMPORTANT] 
 > _All password management is performed through the KDC server, so the ALTER LOGIN command doesn't allow database administrators to change or set passwords for Windows logins_.
 
 #### Connecting to Babelfish using Kerberos authentication
