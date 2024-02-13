@@ -4,6 +4,7 @@ Starting with version 2.1.0, Babelfish includes support for SET statements that 
 - Nested procedures, multiple statements in a batch
 - Variable declarations (for example, `DECLARE @t TABLE (a int, b int);`)
 
+> [!NOTE]
 > The SET statements ***do not*** support query plan retrieval from functions, control flows, and cursors.
 
 You can use a SET statement on the TDS port to turn on/off the following functions: 
