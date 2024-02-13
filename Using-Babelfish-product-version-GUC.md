@@ -12,6 +12,8 @@ _`Major.Minor.Build.Revision`_
 * Revision: 0 and any positive number.
 
 ## Configuring Babelfish product version parameter
+
+> [!TIP]
 **Prerequisite**: _User should must have SUPERUSER role to set this GUC_.
 
 User can set the GUC value by specifying it in postgresql.conf or by ALTER SYSTEM as shown following.
