@@ -4,7 +4,7 @@ Starting with version 4.0.0, Babelfish provides limited support for Full Text Se
 
 ## Overview of Supporting Features for Full-text Search
 
-* `CONTAINS` Clause Support:
+* `CONTAINS` clause Support:
     * Comprehensive handling and translation of `simple_term` search strings.
     * Basic support for the `CONTAINS` clause. 
 
@@ -17,11 +17,12 @@ Starting with version 4.0.0, Babelfish provides limited support for Full Text Se
  )
 ```
 
->**NOTE**: Only supporting English language as of now.
+> [!NOTE]  
+> _Currently, only English language is supported._
 
 
 
-* `FULLTEXT INDEX` Clause Support:
+* `FULLTEXT INDEX` clause Support:
     * Supports only CREATE FULLTEXT INDEX ON table_name(column_name [...n]) KEY INDEX index_name statement.
     * Supports full DROP FULLTEXT INDEX statement..
 
@@ -34,7 +35,7 @@ Starting with version 4.0.0, Babelfish provides limited support for Full Text Se
     * Boolean operators
     * Special characters and Languages other than English aren't supported. You will receive the generic error message for unsupported characters and language
 
-*`Full-text search conditions with special characters or languages other than English are not currently supported in Babelfish`*
+      `Full-text search conditions with special characters or languages other than English are not currently supported in Babelfish`
 
 
 * Currently, the following options aren't supported in Babelfish for `CREATE FULLTEXT INDEX` Clause.
