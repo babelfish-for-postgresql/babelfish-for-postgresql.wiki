@@ -12,3 +12,4 @@
   * [Support for Linked Servers](https://github.com/babelfish-for-postgresql/babelfish-for-postgresql/wiki/Babelfish-Linked-Servers)
   * [Setting Babelfish product version](https://github.com/babelfish-for-postgresql/babelfish-for-postgresql/wiki/Using-Babelfish-product-version-GUC)
   * [Full Text Search](https://github.com/babelfish-for-postgresql/babelfish-for-postgresql/wiki/Full-Text-Search)
+  * [Babelfish Dump and Restore](https://github.com/babelfish-for-postgresql/babelfish-for-postgresql/wiki/Babelfish-dump-and-restore)
