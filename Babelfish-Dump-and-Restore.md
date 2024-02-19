@@ -4,12 +4,12 @@ You can use bbf_dump or bbf_dumpall utilities to perform dump on a Babelfish for
 
 ## **Topics**
 
-* [Prerequisites](https://quip-amazon.com/VLh4AbK3LgqV/Babelfish-dump-and-restore#temp:C:ZEBaee52cfadac84a8da026c2f11)
-* [Limitations and requirements](https://quip-amazon.com/VLh4AbK3LgqV/Babelfish-dump-and-restore#temp:C:ZEB568c99898c1649a29661230b8)
-* [Performing dump on your Babelfish database(s)](https://quip-amazon.com/VLh4AbK3LgqV/Babelfish-dump-and-restore#temp:C:ZEBc5b92ea199f7456aae753eec1)
-* [Restoring dumped Babelfish database(s) on target instance](https://quip-amazon.com/VLh4AbK3LgqV/Babelfish-dump-and-restore#temp:C:ZEB14de208528414161abfd5c339)
-* [Post restore steps](https://quip-amazon.com/VLh4AbK3LgqV/Babelfish-dump-and-restore#temp:C:ZEB17b0bb76c15d4e79b73e5212d)
-* [Dump and restore functionality differences : Babelfish and SQL Server](https://quip-amazon.com/VLh4AbK3LgqV/Babelfish-dump-and-restore#temp:C:ZEB6afe1eaa25334dc5880620b3f)
+* [Prerequisites](#Prerequisites)
+* [Limitations and requirements](#Limitations-and-requirements)
+* [Performing dump on your Babelfish database(s)](#performing-dump)
+* [Restoring dumped Babelfish database(s) on target instance](#restore-database)
+* [Post restore steps](#Post-restore-steps)
+* [Dump and restore functionality differences : Babelfish and SQL Server](#differences)
 
 ### **Prerequisites**
 
@@ -60,7 +60,7 @@ bbf_dumpall --version
     * When you restore the entire Babelfish PostgreSQL database, make sure that the target PostgreSQL database babelfish_db exist. This should be a new database with no existing user data or any user T-SQL databases.
     * When you restore a single Babelfish T-SQL database, make sure that there is no Babelfish T-SQL database with the same name on the target server.
 
-### **Performing dump on your Babelfish database(s)**
+### <a name="performing-dump"> **Performing dump on your Babelfish database(s)**
 
 * Use the following bbf_dumpall command to dump the roles of the Babelfish database.
 
@@ -123,7 +123,7 @@ bbf_dump --dbname=babelfish_db
 
 * (optional) --bbf-database-name=bbf_dbname – The name of the Babelfish T-SQL database for which we require a dump. If not specified, the commands will dump whole Babelfish PostgreSQL database containing all the Babelfish T-SQL databases.
 
-### **Restoring dumped Babelfish database(s) on target instance**
+### <a name=restore-database> **Restoring dumped Babelfish database(s) on target instance**
 
 Make sure that the target instance is a Babelfish for PostgreSQL database.
 
@@ -192,7 +192,7 @@ You must perform the below steps before using the target server.
 
 >The above process is not required for whole Babelfish PostgreSQL database dump.
 
-### **Dump and restore functionality differences : Babelfish and SQL Server**
+### <a name="differences"> **Dump and restore functionality differences : Babelfish and SQL Server**
 
 The following is the dump and restore functionality differences between Babelfish and SQL Server:
 
