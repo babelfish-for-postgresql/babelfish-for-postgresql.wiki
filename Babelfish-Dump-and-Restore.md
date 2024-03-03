@@ -1,6 +1,6 @@
-# Babelfish dump and restore
+# Babelfish Dump and Restore
 
-You can use bbf_dump or bbf_dumpall utilities to perform dump on a Babelfish for PostgreSQL database (babelfish_db) or single Babelfish T-SQL database. You can restore these dumped database(s) on a target instance.
+You can use **bbf_dump** or **bbf_dumpall** utilities to perform dump on a Babelfish for PostgreSQL database (babelfish_db) or single Babelfish T-SQL database. You can restore these dumped database(s) on a target instance.
 
 ## **Topics**
 
@@ -62,7 +62,7 @@ bbf_dumpall --version
 
 ### <a name="performing-dump"> **Performing dump on your Babelfish database(s)**
 
-* Use the following bbf_dumpall command to dump the roles of the Babelfish database.
+Use the following **bbf_dumpall** command to dump the roles of the Babelfish database.
 
 ```
 bbf_dumpall --database babelfish_db \
@@ -83,8 +83,8 @@ The usage of the command-line options is as follows:
 * --database=babelfish_db – The name of Babelfish PostgreSQL database babelfish_db to connect to for dumping roles.
 * (optional) --bbf-database-name=bbf_dbname – The name of the Babelfish T-SQL database to selectively dump T-SQL logins associated with that specific T-SQL database. If you don't specify this, the command will dump all the logins, users and roles of the entire Babelfish for PostgreSQL database.
 
->Note
-The database name under --database or --dbname command-line option is the PostgreSQL database that bbf_dump will connect to in order to dump the Babelfish PostgreSQL database specified using this flag.
+> [!NOTE] 
+> _The database name under --database or --dbname command-line option is the PostgreSQL database that bbf_dump will connect to in order to dump the Babelfish PostgreSQL database specified using this flag._
 
 * --username – The master user name of the Babelfish for PostgreSQL instance with superuser (rds_superuser in case of Aurora PostgreSQL instance) privileges.
 * --roles-only – Dump only roles, no databases or tablespaces.
@@ -92,7 +92,9 @@ The database name under --database or --dbname command-line option is the Postgr
 * (optional) --verbose – The verbose mode that causes bbf_dump to output detailed object comments and start or stop times to the dumpfile, and progress messages to standard error.
 * --no-role-passwords – This doesn't dump passwords for roles. When restored, roles will have a null password, and password authentication will always fail until the password is set.
 * -f file or --file=file – Sends output to the specifiedfile. If not specified, the standard output is used.
-* Use the following bbf_dump command to dump the contents of one or more Babelfish database(s).
+
+
+Use the following **bbf_dump** command to dump the contents of one or more Babelfish database(s).
 
 ```
 bbf_dump --dbname=babelfish_db
@@ -106,9 +108,8 @@ bbf_dump --dbname=babelfish_db
 ```
 
 
-
->You can independently choose bbf_dump_file_name.
-
+> [!NOTE] 
+> _You can independently choose bbf_dump_file_name_
 
 
 * --dbname=dbname or -d dbname – The name of the PostgreSQL database babelfish_db to connect to.
@@ -119,7 +120,8 @@ bbf_dump --dbname=babelfish_db
     * directory – Output a directory-format archive suitable for input into pg_restore. This will create a directory with one file for each table and blob being dumped.
     * tar – Output a tar-format archive suitable for input into pg_restore. The tar format is compatible with the directory format.
 
->For more information on these formats, see [pg_dump](https://www.postgresql.org/docs/current/app-pgdump.html).
+> [!NOTE] 
+> For more information on these formats, see [pg_dump](https://www.postgresql.org/docs/current/app-pgdump.html).
 
 * (optional) --bbf-database-name=bbf_dbname – The name of the Babelfish T-SQL database for which we require a dump. If not specified, the commands will dump whole Babelfish PostgreSQL database containing all the Babelfish T-SQL databases.
 
