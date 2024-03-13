@@ -13,3 +13,5 @@
   * [Setting Babelfish product version](https://github.com/babelfish-for-postgresql/babelfish-for-postgresql/wiki/Using-Babelfish-product-version-GUC)
   * [Full Text Search](https://github.com/babelfish-for-postgresql/babelfish-for-postgresql/wiki/Full-Text-Search)
   * [Babelfish Dump and Restore](https://github.com/babelfish-for-postgresql/babelfish-for-postgresql/wiki/Babelfish-dump-and-restore)
+* Using Babelfish
+  * [Long identifiers](https://github.com/babelfish-for-postgresql/babelfish-for-postgresql/wiki/Long-identifiers)
