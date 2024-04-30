@@ -180,3 +180,5 @@ select sys.babelfish_truncate_identifier('<index_name>' + '<table_name>' + md5('
 ```
 
 Constraint names in PostgreSQL, in general, only require to be unique withing the table (or domain) they are defined on. But there is an exception for constraints that are implemented by an index (primary key, unique and exclusion constraints). In this case the index that implements the constraint must have the same name as the constraint itself. Because of this Babelfish handles names of all constraints the same way as index names.
+
+> _This page was contributed by [Alex Kasko](https://github.com/staticlibs)_
