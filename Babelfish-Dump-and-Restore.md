@@ -143,6 +143,7 @@ Additional helpful options:
 ### <a name=restore-database> **Restoring dumped Babelfish database(s) on target instance**
 
 Make sure that the target instance is a Babelfish for PostgreSQL database.
+
 On the target server, use following command to restore the roles first:
 ```
 psql --host= dest_host \
@@ -198,7 +199,7 @@ You must perform the below steps before using the target server.
 2> go
 ```
 
-[!NOTE] 
+>[!NOTE] 
 >The logins are global objects and are only dumped with the whole Babelfish PostgreSQL database dump. If an individual T-SQL database is dumped with --bbf-database-name then logins are not dumped. So, the above process is only required for the entire Babelfish database restore.
 
 * Logins are not dumped for an individual T-SQL database (Babelfish logical database) dump so database users won't be linked to any logins in the target server after restore, these are called orphaned users. Following command can be used, to link the orphaned users to logins on the target server:
