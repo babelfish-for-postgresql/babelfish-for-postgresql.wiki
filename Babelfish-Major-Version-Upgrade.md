@@ -178,6 +178,7 @@ The following table shows various major version upgrade (MVU) targets available 
 > *For example, if babelfishpg_tsql.migration_mode was multi-db before the upgrade, but after the upgrade it changes to single-db, then you will not able to see any user defined databases that were there before the upgrade.*
 
    The following parameters need to be validated:
+
     a. babelfishpg_tds.tds_default_numeric_precision
     b. babelfishpg_tds.tds_default_numeric_scale
     c. babelfishpg_tsql.database_name
@@ -185,7 +186,8 @@ The following table shows various major version upgrade (MVU) targets available 
     e. babelfishpg_tsql.migration_mode
     f. babelfishpg_tsql.server_collation_name
  
-    **Important**: *It is mandatory to set `babelfishpg_tsql.database_name` parameters using any of the methods given below even if its value is already the same as source cluster*.
+> [!IMPORTANT] 
+> _*It is mandatory to set `babelfishpg_tsql.database_name` parameters using any of the methods given below even if its value is already the same as source cluster*_.
 
    **Using PSQL CLI:**
     Connect via **psql** using the command `${BABELFISH_HOME_NEW}/bin/psql -U postgres -d babelfish_db` and then run following SQL command to restore the above settings to the same values as before the upgrade that you obtained in Step 3:
@@ -208,7 +210,7 @@ The following table shows various major version upgrade (MVU) targets available 
    EOF
    ```
 
-1. Finally after completing any of the steps above, restart the PostgreSQL server for all of the settings to take effect:
+10. Finally after completing any of the steps above, restart the PostgreSQL server for all of the settings to take effect:
 
       ```
       ${BABELFISH_HOME_NEW}/bin/pg_ctl -D ${BABELFISH_DATA_NEW} -l logfile restart
